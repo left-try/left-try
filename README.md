@@ -2,45 +2,58 @@
 
 # Ivan Stakhov
 
-**Product Engineer**
+### Product Engineer · Applied AI · Backend
 
-Building products end to end and applying AI where it creates real value.
+I build products end to end, from product needs to production systems.
 
-[About me](https://stakhovivan.stovo.cc/) · [LinkedIn](https://www.linkedin.com/in/ivan-stakhov/) · [Telegram](https://t.me/stakhov_ivan)
+[Portfolio](https://stakhovivan.stovo.cc/) · [LinkedIn](https://www.linkedin.com/in/ivan-stakhov/) · [Telegram](https://t.me/stakhov_ivan)
 
 </div>
 
 ---
 
-## About
+## Building products with AI
 
-I build products end to end, applying AI where it creates real value. My current work includes AI workflows for app publishing, blog generation, and lead sourcing, supported by production Python services.
+At **[Froxy Labs](https://froxylabs.com)**, I work on **[Froxi AI](https://froxi.ai)**, a product with **400+ registered users**, and have delivered **two client projects end to end**.
 
-At Froxy Labs, I work across product behavior, service integrations, evaluation, and guardrails to make these workflows useful and reliable.
+My work spans app code scanning and AI-assisted publishing, from categorization and store content to publishing-profile setup for Google Play Console and App Store Connect. I also build blog-generation and lead-sourcing systems, connecting AI workflows with production services, evaluation, and guardrails.
 
----
+## Selected projects
 
-## Core Stack
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Area | Technologies |
-|---|---|
-| **Product engineering** | Product discovery, defining scope, end-to-end delivery, user feedback, iteration |
-| **Applied AI / Agents** | LangChain, LangGraph, LangMem, OpenAI SDK, RAG, Qdrant, pgvector, MCP, tool calling |
-| **Backend** | Python, FastAPI, asyncio, Pydantic, SQLAlchemy, REST APIs, WebSockets |
-| **Data & background work** | PostgreSQL, Redis, Celery, Kafka |
-| **Infrastructure & testing** | Docker, Kubernetes, Linux, GitHub Actions, CI/CD, pytest, Robot Framework |
-| **Systems & security** | Rust, Go, C, C++, Lua |
+### [Stovo](https://stovo.cc) · [Source](https://github.com/stovo-team/stovo)
 
----
+A self-hosted corporate messenger and workspace for teams.
 
-## Featured Projects
+</td>
+<td width="50%" valign="top">
 
-- **[Stovo](https://stovo.cc)** ([source](https://github.com/stovo-team/stovo)) — self-hosted corporate messenger and workspace for teams.
-- **[Open Prompt Format](https://github.com/stovo-team/open-prompt-format)** — repository-first format and tooling for portable prompts.
-- **[okf-agent](https://github.com/left-try/okf-agent)** — a repository-owned knowledge bundle and local search index for coding agents, with CLI and MCP workflows.
-- **[mae](https://github.com/left-try/mae)** — a universal software migration engine translating web applications to native desktop targets with automated verification.
+### [Open Prompt Format](https://github.com/stovo-team/open-prompt-format)
 
----
+A repository-first format and tooling for portable prompts.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [okf-agent](https://github.com/left-try/okf-agent)
+
+A repository-owned knowledge bundle and local search index for coding agents, with CLI and MCP workflows.
+
+</td>
+<td width="50%" valign="top">
+
+### [mae](https://github.com/left-try/mae)
+
+A software migration engine for translating web applications to native desktop targets, with automated verification.
+
+</td>
+</tr>
+</table>
 
 ## Experience
 
@@ -48,26 +61,28 @@ At Froxy Labs, I work across product behavior, service integrations, evaluation,
 
 *June 2025 – present*
 
-- Built app-publishing workflows from code scanning and categorization through store content and publishing-profile setup for Google Play Console and App Store Connect, using AI automation with evaluation and guardrails.
-- Connected Python/FastAPI services, asynchronous jobs, PostgreSQL, Redis/Celery, REST APIs, and WebSockets to turn these workflows into product features.
-- Expanded the product with blog-generation and lead-sourcing workflows; integrated Stripe, RevenueCat, and PostHog, and supported deployments, CI/CD, and automated tests.
+- Build app-publishing workflows, blog-generation and lead-sourcing systems, and deliver client projects end to end.
+- Connect Python/FastAPI services, asynchronous jobs, PostgreSQL, Redis/Celery, REST APIs, and WebSockets to ship product features.
+- Integrate Stripe, RevenueCat, and PostHog; support deployments, CI/CD, and automated tests.
 
 ### [Rspamd](https://rspamd.com) — Software Engineer
 
 *November 2023 – January 2025*
 
-- Developed Redis-backed Lua plugins, including replies and improvements to known_senders.
-- Migrated C/C++ cryptographic code to OpenSSL 3.0 APIs and built a secretbox header encoding/decoding module.
-- Added Python utilities and Python/Robot Framework integration tests.
+- Developed Redis-backed Lua plugins, including replies and improvements to known_senders, extending spam-filtering capabilities.
+- Migrated C/C++ cryptographic code to OpenSSL 3.0 APIs and built a secretbox header encoding/decoding module, supporting the project's cryptographic functionality.
+- Added Python utilities and Python/Robot Framework integration tests to support development and regression testing.
 
----
+## Toolkit
 
-## Education & Recognition
+**Applied AI:** LangChain, LangGraph, LangMem, OpenAI SDK, RAG, Qdrant, pgvector, MCP, tool calling  
+**Backend & infrastructure:** Python, FastAPI, PostgreSQL, Redis, Celery, Kafka, Docker, Kubernetes, Linux, CI/CD  
+**Systems & testing:** Rust, Go, C, C++, Lua, pytest, Robot Framework
 
-- AUCA / Bard, 2023–2027 — double-degree program with Bard College.
-- ICPC NERC semifinalist / 3rd Degree Diploma, 2023–2026.
-- RuCode finalist, 2024.
+## Talk
 
-## Talks
+**Black Hole Attack** — Mad ML Talks, November 19, 2026. [Watch the talk](https://www.youtube.com/watch?v=ktEiIduRogA) · [Materials on GitHub](https://github.com/left-try/black-hole-attack)
 
-- **Black Hole Attack** — Mad ML Talks, November 19, 2026. [Watch the talk](https://www.youtube.com/watch?v=ktEiIduRogA) · [Materials on GitHub](https://github.com/left-try/black-hole-attack).
+## Education & recognition
+
+AUCA / Bard double-degree program, 2023–2027 · ICPC NERC semifinalist / 3rd Degree Diploma, 2023–2026 · RuCode finalist, 2024
