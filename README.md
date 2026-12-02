@@ -33,9 +33,9 @@ A self-hosted corporate messenger and workspace for teams.
 </td>
 <td width="50%" valign="top">
 
-### [Open Prompt Format](https://github.com/stovo-team/open-prompt-format)
+### [AI Mock Interviewer](https://github.com/left-try/ai-mock-interviewer)
 
-A repository-first format and tooling for portable prompts.
+Practice backend screening and system design interviews with an AI interviewer, voice workflows, and structured feedback.
 
 </td>
 </tr>
@@ -74,6 +74,11 @@ A software migration engine for translating web applications to native desktop t
 - Developed Redis-backed Lua plugins, including replies and improvements to known_senders, extending spam-filtering capabilities.
 - Migrated C/C++ cryptographic code to OpenSSL 3.0 APIs and built a secretbox header encoding/decoding module, supporting the project's cryptographic functionality.
 - Added Python utilities and Python/Robot Framework integration tests to support development and regression testing.
+
+## Open-source contributions
+
+- **[Rspamd](https://github.com/rspamd/rspamd)** — contributed Redis-backed Lua plugins, OpenSSL 3 migration work, cryptographic utilities, and integration tests.
+- **[Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)** — [pull requests](https://github.com/OrchestratorInc/agent-orchestrator/pulls?q=is%3Apr+author%3Aleft-try) covering agent integrations, chat behavior, and desktop settings.
 
 ## Toolkit
 
