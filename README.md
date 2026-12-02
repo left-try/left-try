@@ -10,6 +10,8 @@ I build products end to end, from product needs to production systems.
 
 </div>
 
+![From product needs through AI workflows to production systems](assets/product-flow.svg)
+
 ---
 
 ## Building products with AI
@@ -24,7 +26,7 @@ My work spans app code scanning and AI-assisted publishing, from categorization 
 <tr>
 <td width="50%" valign="top">
 
-### [Stovo](https://stovo.cc) · [Source](https://github.com/stovo-team/stovo)
+### [Stovo](https://github.com/stovo-team/stovo)
 
 A self-hosted corporate messenger and workspace for teams.
 
@@ -79,7 +81,7 @@ A software migration engine for translating web applications to native desktop t
 **Backend & infrastructure:** Python, FastAPI, PostgreSQL, Redis, Celery, Kafka, Docker, Kubernetes, Linux, CI/CD  
 **Systems & testing:** Rust, Go, C, C++, Lua, pytest, Robot Framework
 
-## Talk
+## Talks & Publications
 
 **Black Hole Attack** — Mad ML Talks, November 19, 2026. [Watch the talk](https://www.youtube.com/watch?v=ktEiIduRogA) · [Materials on GitHub](https://github.com/left-try/black-hole-attack)
 
