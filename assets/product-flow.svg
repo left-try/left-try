@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">From idea to production</title>
+<desc id="desc">Product, AI workflows, and production systems connected in an end-to-end flow.</desc>
+<rect width="1200" height="260" rx="24" fill="#0d1117"/>
+<path d="M65 58H1135" stroke="#303b4c"/>
+<text x="65" y="40" fill="#8b9bb1" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">FROM IDEA TO PRODUCTION</text>
+<path d="M344 145H420M744 145H820" stroke="#536983" stroke-width="2"/>
+<path d="M412 140L420 145L412 150M812 140L820 145L812 150" fill="none" stroke="#79c0ff" stroke-width="2"/>
+<rect x="65" y="87" width="279" height="116" rx="14" fill="#161f2b" stroke="#31445c"/>
+<rect x="421" y="87" width="323" height="116" rx="14" fill="#16282c" stroke="#32615d"/>
+<rect x="821" y="87" width="314" height="116" rx="14" fill="#201d30" stroke="#51446c"/>
+<text x="91" y="126" fill="#79c0ff" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">01 / DISCOVER</text>
+<text x="91" y="164" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="25" font-weight="bold">Product needs</text>
+<text x="447" y="126" fill="#7ee8ca" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">02 / BUILD</text>
+<text x="447" y="164" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="25" font-weight="bold">AI workflows</text>
+<text x="847" y="126" fill="#d2a8ff" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">03 / SHIP</text>
+<text x="847" y="164" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="25" font-weight="bold">Production systems</text>
+</svg>
